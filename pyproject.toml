@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "webshop-tech-detector"
 version = "0.1.0"
-description = "CLI scaffold and shared models for conservative webshop engine detection."
+description = "CLI for conservative homepage-based webshop engine detection."
 readme = "README.md"
 requires-python = ">=3.11"
 keywords = ["cli", "detection", "shopify", "webshop", "woocommerce"]
