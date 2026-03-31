@@ -1,7 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
 [project]
 name = "webshop-tech-detector"
 version = "0.1.0"
-description = "Add your description here"
+description = "CLI scaffold and shared models for conservative webshop engine detection."
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+keywords = ["cli", "detection", "shopify", "webshop", "woocommerce"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "beautifulsoup4>=4.12,<5.0",
+    "httpx>=0.27,<1.0",
+    "typer>=0.12,<1.0",
+]
+
+[project.scripts]
+webshop-detector = "webshop_tech_detector.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<9.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
